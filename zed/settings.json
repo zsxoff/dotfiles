@@ -2,6 +2,7 @@
   // Local proxy
   // "proxy": "socks5://127.0.0.1:8888",
 
+  "cli_default_open_behavior": "new_window",
   "collaboration_panel": {
     "dock": "left"
   },
@@ -116,7 +117,7 @@
   "buffer_font_size": 15.0,
   "buffer_font_weight": 600,
   "buffer_line_height": {
-    "custom": 1.7
+    "custom": 1.8
   },
   "current_line_highlight": "none",
   "ensure_final_newline_on_save": true,
@@ -162,7 +163,7 @@
   "minimap": {
     "show": "always"
   },
-  "theme": "Monokai Nebula",
+  "theme": "Carbonfox",
   "ui_font_family": "Arimo",
   "ui_font_size": 13,
   "wrap_guides": [88, 120],
@@ -227,7 +228,7 @@
     "ruff": {
       "initialization_options": {
         "settings": {
-          "lineLength": 88,
+          "lineLength": 120,
           "lint": {
             "extendSelect": [
               "D401", // First line of docstring should be in imperative mood
@@ -250,9 +251,13 @@
         }
       }
     },
-    "taplo": {
-      "settings": {
-        "array_auto_collapse": false
+    "pyrefly": {
+      "initialization_options": {
+        "python": {
+          "pyrefly": {
+            "displayTypeErrors": "force-on"
+          }
+        }
       }
     }
   }
