@@ -2,8 +2,30 @@
 set $mod Mod1
 
 # Programs
-set $term alacritty
-set $menu dmenu_run -b -fn 'Arimo-12' -p '> ' -nb '#000000' -nf '#FFFFFF'
+set $term kitty
+set $menu rofi -show drun
+
+# Default dmenu
+# set $menu dmenu_run -b -fn 'Arimo-12' -p '> ' -nb '#000000' -nf '#FFFFFF'
+
+# Wallpaper
+# exec_always swaybg -m fill -i /usr/share/backgrounds/archlinux/split.png
+
+# Launch
+exec fcitx5 -d
+exec blueman-applet
+exec nm-applet
+exec opensnitch-ui
+
+# GTK
+exec_always {
+    gsettings set org.gtk.Settings.FileChooser window-size '(1000, 500)'
+    gsettings set org.gnome.desktop.interface gtk-theme 'Orchis-Dark'
+    gsettings set org.gnome.desktop.interface.wm.preferences theme 'Orchis-Dark'
+    gsettings set org.gnome.desktop.interface icon-theme 'Papirus-Dark'
+    gsettings set org.gnome.desktop.interface cursor-size '24'
+    gsettings set org.gnome.desktop.interface font-name 'Arimo 10'
+}
 
 # Vim mode
 set $left  h
@@ -200,26 +222,36 @@ input * {
     bindsym $mod+minus scratchpad show
 
 default_border pixel 1
+gaps inner 8
+
+# Colors
+
+# class border background text indicator child_border
+client.focused #4c7899 #0CFA66 #ffffff #0CFA66 #0CFA66
+
+# bar {
+#     position top
+#
+#     # When the status_command prints a new line to stdout, swaybar updates. The default
+#     # just shows the current date and time.
+#     status_command while date +'%Y-%m-%d %X'; do sleep 1; done
+#
+#     font pango:Arimo 12
+#
+#     colors {
+#         statusline         #FFFFFF
+#         background         #000000
+#         inactive_workspace #32323200 #32323200 #5c5c5c
+#         focused_workspace  #00000000 #00000000 #15C1FF
+#     }
+#
+#     tray {
+#         icon_theme "Papirus-Dark"
+#     }
+# }
 
 bar {
-    position top
-
-    # When the status_command prints a new line to stdout, swaybar updates. The default
-    # just shows the current date and time.
-    status_command while date +'%Y-%m-%d %X'; do sleep 1; done
-
-    font pango:Arimo 12
-
-    colors {
-        statusline         #FFFFFF
-        background         #000000
-        inactive_workspace #32323200 #32323200 #5c5c5c
-        focused_workspace  #00000000 #00000000 #15C1FF
-    }
-
-    tray {
-        icon_theme "Papirus-Dark"
-    }
+    swaybar_command waybar
 }
 
 include /etc/sway/config.d/*
