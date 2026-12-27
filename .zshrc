@@ -85,11 +85,13 @@ compdef kubecolor=kubectl
 # ----------------------------------------------------------------------------------------------------------------------
 # Aliases
 
-alias la="eza -la --icons -s type"
-alias ll="eza -ll --icons -s type"
-alias ls="eza --icons -s type"
-alias lll="eza -ll --icons -s type --loc --header"
-alias tree="eza --tree --icons -s type"
+#alias eza="eza --icons -s type"
+alias eza="eza -s type"
+alias la="eza -la"
+alias ll="eza -ll"
+alias ls="eza"
+alias lll="eza -ll --loc --header"
+alias tree="eza --tree"
 alias kubectl="kubecolor"
 alias k="kubectl"
 alias kc="kubeconform"
