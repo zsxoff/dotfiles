@@ -36,14 +36,15 @@ fi
 
 plugins=(
     # battery
-    # autoupdate     # https://github.com/tamcore/autoupdate-oh-my-zsh-plugins
-    # you-should-use # https://github.com/MichaelAquilina/zsh-you-should-use
+    # autoupdate              # https://github.com/tamcore/autoupdate-oh-my-zsh-plugins
+    # you-should-use          # https://github.com/MichaelAquilina/zsh-you-should-use
+    # zsh-syntax-highlighting # https://github.com/zsh-users/zsh-syntax-highlighting
     # direnv
 
     git
     gitfast
-    zsh-autosuggestions     # https://github.com/zsh-users/zsh-autosuggestions
-    zsh-syntax-highlighting # https://github.com/zsh-users/zsh-syntax-highlighting
+    zsh-autosuggestions # https://github.com/zsh-users/zsh-autosuggestions
+    zsh-patina          # https://github.com/michel-kraemer/zsh-patina
 )
 
 ZSH_AUTOSUGGEST_BUFFER_MAX_SIZE="20"
