@@ -1,5 +1,5 @@
 {
-  "http.proxy": "socks5://127.0.0.1:8888",
+  // "http.proxy": "socks5://127.0.0.1:8888",
 
   // Disable update because it's rule over package manager
   "update.mode": "none",
@@ -12,11 +12,13 @@
 
   // Window
   "window.commandCenter": false,
-  "window.menuBarVisibility": "hidden",
+  "window.menuBarVisibility": "compact",
   "window.titleBarStyle": "custom",
 
   // Chat
   "chat.commandCenter.enabled": false,
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "chat.titleBar.signIn.enabled": false,
 
   // Continue
   "continue.enableConsole": true,
@@ -24,8 +26,10 @@
   "continue.telemetryEnabled": false,
 
   // Workbench
-  "workbench.colorTheme": "Carbonfox",
+  "workbench.browser.showInTitleBar": false,
+  "workbench.colorTheme": "Styrokai++ (No Italics or Bold)",
   "workbench.editor.showTabIndex": true,
+  "workbench.experimental.modernUI": true,
   "workbench.iconTheme": "symbols",
   "workbench.layoutControl.enabled": false,
   "workbench.navigationControl.enabled": false,
@@ -51,17 +55,17 @@
   "editor.folding": false,
   "editor.fontFamily": "'JetBrainsMono Nerd Font Mono'",
   "editor.fontLigatures": true,
-  "editor.fontSize": 17,
-  "editor.fontWeight": "600",
+  "editor.fontSize": 15,
+  "editor.fontWeight": "500",
   "editor.formatOnPaste": false,
   "editor.formatOnSave": true,
   "editor.formatOnType": true,
   "editor.inlineSuggest.enabled": true,
   "editor.inlineSuggest.minShowDelay": 0,
   "editor.inlineSuggest.syntaxHighlightingEnabled": true,
-  "editor.letterSpacing": -0.8,
+  "editor.letterSpacing": -0.2,
   "editor.lightbulb.enabled": "off",
-  "editor.lineHeight": 1.7,
+  "editor.lineHeight": 1.8,
   "editor.lineNumbers": "on",
   "editor.linkedEditing": true,
   "editor.minimap.enabled": true,
@@ -116,8 +120,8 @@
     "editor.formatOnType": true,
     "editor.codeActionsOnSave": {
       "source.fixAll.ruff": "explicit",
-      "source.organizeImports.ruff": "always",
-    },
+      "source.organizeImports.ruff": "always"
+    }
   },
 
   // Go (https://marketplace.visualstudio.com/items?itemName=golang.Go)
@@ -129,7 +133,7 @@
 
   // Code Runner (https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner)
   "code-runner.executorMap": {
-    "rust": "RUST_LOG=\"debug\" cargo run $fileName",
+    "rust": "RUST_LOG=\"debug\" cargo run $fileName"
   },
 
   // Hadolint (https://marketplace.visualstudio.com/items?itemName=exiasr.hadolint)
@@ -141,33 +145,33 @@
   // Linter (https://marketplace.visualstudio.com/items?itemName=fnando.linter)
   "linter.linters": {
     "yamllint": {
-      "languages": ["yaml", "dockercompose"],
-    },
+      "languages": ["yaml", "dockercompose"]
+    }
   },
 
   // Formatters
   "[dockercompose]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[dockerfile]": {
-    "editor.defaultFormatter": "docker.docker",
+    "editor.defaultFormatter": "docker.docker"
   },
   "[html]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[javascript]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[json]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[jsonc]": {
-    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "[markdown]": {
-    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one"
   },
   "[yaml]": {
-    "editor.defaultFormatter": "redhat.vscode-yaml",
-  },
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  }
 }
