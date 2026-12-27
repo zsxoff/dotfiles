@@ -17,7 +17,7 @@ To set up the configuration, run the commands from the root of the repository.
   - [Linux](#linux)
     - [Fonts](#fonts)
     - [Xresources](#xresources)
-    - [xsettingsd](#xsettingsd)
+    - [Xsettingsd](#xsettingsd)
     - [Sway](#sway)
     - [Waybar](#waybar)
     - [Rofi](#rofi)
@@ -99,7 +99,7 @@ ln -s "$PWD/.fonts.conf" "$HOME/.fonts.conf"
 ln -s "$PWD/.Xresources" "$HOME/.Xresources"
 ```
 
-### xsettingsd
+### Xsettingsd
 
 ```bash
 ln -s "$PWD/.xsettingsd" "$HOME/.xsettingsd"
