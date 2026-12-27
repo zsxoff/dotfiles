@@ -1,0 +1,63 @@
+/*
+ * name:     xoff
+ * author:   Konstantin Dobratulin (https://github.com/zsxoff)
+ * license:  MIT
+ * upstream: https://github.com/zsxoff/xoff-theme/blob/main/packages/rofi/xoff.rasi
+ * blurb:    Contrasting theme with a black background (WCAG AA / AAA).
+ */
+
+* {
+	background-color: transparent;
+	font: "JetBrains Mono 12";
+}
+
+window {
+	background-color: #000;
+	padding: 0;
+}
+
+mainbox {
+	children: [inputbar, listview];
+	spacing: 12px;
+	padding: 12px;
+}
+
+inputbar {
+	children: [textbox-prompt-colon, entry];
+}
+
+textbox-prompt-colon {
+	expand: false;
+	str: ">";
+	text-color: #0CFA66;
+}
+
+entry {
+	padding: 0 6px;
+	text-color: #FFF;
+}
+
+listview {
+	scrollbar: false;
+}
+
+element {
+	children: [element-text];
+	spacing: 0;
+	padding: 4px 0;
+}
+
+element-text {
+	background-color: inherit;
+	text-color: inherit;
+}
+
+element normal, element alternate {
+	background-color: transparent;
+	text-color: #A6A6A6;
+}
+
+element selected {
+	background-color: #0CFA66;
+	text-color: #000;
+}

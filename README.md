@@ -20,6 +20,7 @@ To set up the configuration, run the commands from the root of the repository.
     - [xsettingsd](#xsettingsd)
     - [Sway](#sway)
     - [Waybar](#waybar)
+    - [Rofi](#rofi)
     - [River](#river)
     - [Labwc](#labwc)
   - [License](#license)
@@ -114,6 +115,12 @@ ln -s "$PWD/sway" "$HOME/.config/sway"
 
 ```bash
 ln -s "$PWD/waybar" "$HOME/.config/waybar"
+```
+
+### Rofi
+
+```bash
+ln -s "$PWD/rofi" "$HOME/.config/rofi"
 ```
 
 ### River
