@@ -44,7 +44,8 @@ window#waybar,
 }
 
 #workspaces button.urgent,
-#privacy-item.screenshare {
+#privacy-item.screenshare,
+#privacy-item.audio-in {
     background-color: #FA3B05;
 }
 
@@ -88,6 +89,8 @@ window#waybar,
     border-left: none;
 }
 
+#privacy,
+#mpris,
 #network,
 #tray {
     margin-left: 6px;
@@ -110,8 +113,7 @@ window#waybar,
 }
 
 #battery.charging,
-#battery.plugged,
-#privacy-item.audio-in {
+#battery.plugged {
     background-color: #4BCE4F;
 }
 
@@ -154,14 +156,54 @@ window#waybar,
 }
 
 #privacy-item {
-    min-width: 30px;
-    min-height: 30px;
+    min-width: 22px;
+    min-height: 22px;
+    margin: 4px 0;
     padding: 0;
     border: none;
     border-radius: 50%;
     box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
 }
 
+@keyframes screenshare-flow {
+    to {
+        background-color: #FF6136;
+    }
+}
+
+@keyframes audio-out-flow {
+    to {
+        background-color: #4BCE4F;
+    }
+}
+
+@keyframes location-flow {
+    to {
+        background-color: #FF54A1;
+    }
+}
+
+#privacy-item.screenshare,
+#privacy-item.audio-in,
+#privacy-item.audio-out,
+#privacy-item.location {
+    animation: 3s ease-in-out infinite alternate;
+}
+
+#privacy-item.screenshare {
+    animation-name: screenshare-flow;
+}
+
+#privacy-item.audio-in {
+    animation-name: screenshare-flow;
+}
+
 #privacy-item.audio-out {
-    background-color: #15C1FF;
+    background-color: #0CFA66;
+    animation-name: audio-out-flow;
+}
+
+#privacy-item.location {
+    background-color: #FA0474;
+    animation-name: location-flow;
 }
